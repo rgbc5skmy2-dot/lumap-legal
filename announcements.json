@@ -1,6 +1,30 @@
 {
   "announcements": [
     {
+      "id": "2026-12-12-v2.0.0",
+      "date": "2026-12-12",
+      "platform": "ios",
+      "title": {
+        "ja": "バージョン 2.0.0 のお知らせ",
+        "en": "What's new in version 2.0.0",
+        "zhHant": "2.0.0 版更新內容",
+        "ko": "버전 2.0.0 업데이트 안내",
+        "zhHans": "2.0.0 版更新内容",
+        "pt": "Novidades da versão 2.0.0",
+        "th": "มีอะไรใหม่ในเวอร์ชัน 2.0.0"
+      },
+      "body": {
+        "ja": "・台湾・韓国・アメリカなど 16 か国で、県や州ごとに写真で塗れる「国の中の地域の地図」ができました。World で国を押してみてください。\n\n・設定の「国と地図」で本拠地の国を選ぶと、ホームのいちばん上にその国の地図が出ます。\n\n・新しく「アルバム」ができました。ホームの Album から、旅の写真を 1 枚ずつめくったり、作った作品をまとめて見返したりできます。\n\n・そのほか、使いやすさの改善と不具合の修正を行いました。\n\nまだの方は、最新のバージョンへのアップデートをお願いします。",
+        "en": "・New: region maps for 16 countries, including Taiwan, Korea and the U.S. Fill each state or province with your photos. Tap a country in World to try it.\n\n・Choose your home country in Settings → Countries & Maps to put its map at the top of Home.\n\n・New Album: from Album on Home, flip through your trip photos one by one or look back at all the artworks you made.\n\n・Other improvements and bug fixes.\n\nIf you haven't yet, please update to the latest version.",
+        "zhHant": "・新增「國家內的地區地圖」！台灣、韓國、美國等 16 個國家，可以用照片填滿每個縣市或州。在 World 點一下國家試試看。\n\n・在設定的「國家與地圖」選擇你的本國，首頁最上方就會顯示那個國家的地圖。\n\n・新增「相簿」！從首頁的 Album，可以一張一張翻看旅行的照片，也能一起回顧做好的作品。\n\n・其他使用體驗的改善與錯誤修正。\n\n還沒更新的朋友，請更新到最新版本。",
+        "ko": "・대만, 한국, 미국 등 16개 나라에서 도·주마다 사진으로 채우는 \"나라 안의 지역 지도\"가 생겼어요. World에서 나라를 눌러 보세요.\n\n・설정의 \"나라와 지도\"에서 내 나라를 고르면 홈 맨 위에 그 나라의 지도가 나와요.\n\n・새로운 \"앨범\"이 생겼어요. 홈의 Album에서 여행 사진을 한 장씩 넘겨 보거나, 만든 작품을 한곳에서 돌아볼 수 있어요.\n\n・그 밖의 사용성 개선과 버그 수정.\n\n아직 업데이트하지 않으셨다면 최신 버전으로 업데이트해 주세요.",
+        "zhHans": "・新增\"国家内的地区地图\"！台湾、韩国、美国等 16 个国家，可以用照片填满每个省、州或县市。在 World 点一下国家试试看。\n\n・在设置的\"国家与地图\"中选择你的本国，首页最上方就会显示该国家的地图。\n\n・新增\"相册\"！从首页的 Album，可以一张一张翻看旅行照片，也能一起回顾做好的作品。\n\n・其他使用体验的改进与问题修复。\n\n还没有更新的朋友，请更新到最新版本。",
+        "pt": "・Novo: mapas por região em 16 países, como Taiwan, Coreia e EUA. Preencha cada estado ou província com suas fotos. Toque em um país em World para experimentar.\n\n・Escolha seu país em Ajustes → Países e mapas para mostrar o mapa dele no topo da tela inicial.\n\n・Novo Álbum: em Album, na tela inicial, passe as fotos das viagens uma a uma ou reveja todas as artes que você criou.\n\n・Outras melhorias e correções.\n\nSe ainda não atualizou, atualize para a versão mais recente.",
+        "th": "・ใหม่! แผนที่ภูมิภาคใน 16 ประเทศ เช่น ไต้หวัน เกาหลี และสหรัฐอเมริกา เติมรูปภาพลงในแต่ละจังหวัดหรือรัฐได้ ลองแตะประเทศใน World ดูสิ\n\n・เลือกประเทศของคุณใน การตั้งค่า → ประเทศและแผนที่ แผนที่ของประเทศนั้นจะแสดงที่ด้านบนสุดของหน้าแรก\n\n・ใหม่! อัลบั้ม แตะ Album ในหน้าแรกเพื่อเลื่อนดูรูปภาพจากการเดินทางทีละรูป หรือดูผลงานทั้งหมดที่สร้างไว้\n\n・การปรับปรุงการใช้งานและการแก้ไขข้อบกพร่องอื่นๆ\n\nหากยังไม่ได้อัปเดต โปรดอัปเดตเป็นเวอร์ชันล่าสุด"
+      },
+      "link": "appStore"
+    },
+    {
       "id": "2026-11-21-v1.6.0",
       "date": "2026-11-21",
       "platform": "ios",
